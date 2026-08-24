@@ -43,23 +43,23 @@ The exact transport and configuration depend on the selected setup.
 
 ## 1. Clone the repository
 
-Clone the project:
+Clone the project from GitHub:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/your-user/your-repository.git
 cd DJI-Link
 ```
 
-Replace `<repository-url>` with the URL of your GitHub repository.
+Replace `your-user/your-repository` with the actual GitHub repository path.
 
 ## 2. Check the repository documentation
 
 Before building anything, review:
 
-* the main [`[README](https://chatgpt.com/)`](../);
-* [`[Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi)`](Raspberry-Pi);
-* [`[Architecture](https://chatgpt.com/c/Architecture)`](Architecture);
-* [`[Troubleshooting](https://chatgpt.com/c/Troubleshooting)`](Troubleshooting).
+* the main [README](../);
+* [Raspberry Pi](Raspberry-Pi);
+* [Architecture](Architecture);
+* [Troubleshooting](Troubleshooting).
 
 The repository may contain additional setup instructions for the current development branch.
 
@@ -89,11 +89,11 @@ The exact dependencies and build options depend on the platform.
 >
 > Use the platform-specific instructions from the repository README if your system requires additional packages or configuration.
 
-## 4. Set up the [[Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi)](Raspberry-Pi) bridge
+## 4. Set up the [Raspberry Pi](Raspberry-Pi) bridge
 
 When using the Raspberry Pi setup, configure the Pi according to:
 
-**[[Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi)](Raspberry-Pi)**
+**[Raspberry Pi](Raspberry-Pi)**
 
 The Pi-side software is located under:
 
@@ -137,7 +137,7 @@ Check that expected values are changing and that the connection remains stable.
 
 If telemetry is unavailable, see:
 
-**[[Troubleshooting](https://chatgpt.com/c/Troubleshooting)](Troubleshooting)**
+**[Troubleshooting](Troubleshooting)**
 
 ## 8. Test non-flight functionality first
 
@@ -159,7 +159,7 @@ Do not begin testing with the aircraft in the air.
 
 Read:
 
-**[[How to Fly](https://chatgpt.com/c/How-to-Fly)](How-to-Fly)**
+**[How to Fly](How-to-Fly)**
 
 before attempting any flight-control operation.
 
@@ -167,7 +167,7 @@ before attempting any flight-control operation.
 
 Developers who want to modify DJI Link should continue with:
 
-**[[Development](https://chatgpt.com/c/Development)](Development)**
+**[Development](Development)**
 
 The development guide covers the source tree, build process, tests and useful development workflows.
 
@@ -183,7 +183,7 @@ Check:
 * bridge process status;
 * the expected listening port.
 
-See [`[docs/NETWORK_FIX.md](https://chatgpt.com/blob/main/docs/NETWORK_FIX.md)`](../blob/main/docs/NETWORK_FIX.md) in the repository for additional network troubleshooting.
+See [`docs/NETWORK_FIX.md`](../docs/NETWORK_FIX.md) in the repository for additional network troubleshooting.
 
 ### No telemetry
 
@@ -193,8 +193,8 @@ Then check whether the required bridge and protocol components are running.
 
 See:
 
-* [`[TELEMETRY_TRUTH.md](https://chatgpt.com/tree/main/dji_link_beta/reverse_docs)`](../tree/main/dji_link_beta/reverse_docs)
-* [`[TELEMETRY_TABLE.txt](https://chatgpt.com/tree/main/dji_link_beta/reverse_docs)`](../tree/main/dji_link_beta/reverse_docs)
+* [`dji_link_beta/reverse_docs/TELEMETRY_TRUTH.md`](../dji_link_beta/reverse_docs/TELEMETRY_TRUTH.md)
+* [`dji_link_beta/reverse_docs/TELEMETRY_TABLE.txt`](../dji_link_beta/reverse_docs/TELEMETRY_TABLE.txt)
 
 ### The application builds but does not connect
 
@@ -220,7 +220,7 @@ Find the first point where communication stops.
 
 Once the basic setup works, continue with:
 
-* **[[Architecture](https://chatgpt.com/c/Architecture)](Architecture)** — understand the internal structure.
-* **[[Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi)](Raspberry-Pi)** — configure the bridge in detail.
-* **[[How to Fly](https://chatgpt.com/c/How-to-Fly)](How-to-Fly)** — learn the supported flight workflow.
-* **[[Development](https://chatgpt.com/c/Development)](Development)** — start modifying the project.
+* **[Architecture](Architecture)** — understand the internal structure.
+* **[Raspberry Pi](Raspberry-Pi)** — configure the bridge in detail.
+* **[How to Fly](How-to-Fly)** — learn the supported flight workflow.
+* **[Development](Development)** — start modifying the project.
