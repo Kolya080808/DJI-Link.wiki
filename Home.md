@@ -1,5 +1,7 @@
 # DJI Link Wiki
 
+**Project site:** https://dream-catcher-project.ru/ · **Repository:** https://github.com/Kolya080808/DJI-Link
+
 DJI Link is an unofficial project for controlling and monitoring a DJI Mavic Mini 1 (WM160) from a computer.
 
 The project contains:
@@ -16,6 +18,10 @@ The project contains:
 > This project can control a real aircraft. Use it only with hardware you own or are authorized to operate. Unofficial flight-control software can cause crashes, flyaways, damage or injury.
 
 ## Start here
+
+The [project site](https://dream-catcher-project.ru/) has the short product overview,
+browser-based download selector and links to the current release assets. This Wiki
+remains the detailed user and developer documentation.
 
 * **[Getting Started](Getting-Started)** — install the software and make the first connection.
 * **[Architecture](Architecture)** — understand how the PC, Raspberry Pi, remote controller and drone communicate.
