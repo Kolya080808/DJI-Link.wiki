@@ -23,7 +23,7 @@
 - [Telemetry — Reverse Engineering](Telemetry-Reverse-Engineering)
 - [Camera and Media — Reverse Engineering](Camera-and-Media-Reverse-Engineering)
 - [Flight Parameters — Reverse Engineering](Flight-Parameters-Reverse-Engineering)
-- [Research Status](Reverse-Engineering-Status)
+- [Research Status](Reverse-Engineering-Research-Status)
 
 ## Protocol and subsystems
 
