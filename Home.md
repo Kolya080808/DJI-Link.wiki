@@ -17,15 +17,15 @@ The project contains:
 
 ## Start here
 
-* **[[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)** — install the software and make the first connection.
-* **[[Architecture](https://chatgpt.com/c/Architecture)](Architecture)** — understand how the PC, Raspberry Pi, remote controller and drone communicate.
-* **[[Installation](https://chatgpt.com/c/Installation)](Installation)** — platform-specific installation instructions.
-* **[[How to Fly](https://chatgpt.com/c/How-to-Fly)](How-to-Fly)** — controls, flight workflow and safety notes.
-* **[[Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi)](Raspberry-Pi)** — setup and troubleshooting for the Pi bridge.
-* **[[Development](https://chatgpt.com/c/Development)](Development)** — build the project and run tests locally.
-* **[[CI/CD and Releases](https://chatgpt.com/c/CI-CD-and-Releases)](CI-CD-and-Releases)** — builds, release tags and packaged artifacts.
-* **[[Troubleshooting](https://chatgpt.com/c/Troubleshooting)](Troubleshooting)** — common problems and fixes.
-* **[[Reverse Engineering](https://chatgpt.com/c/Reverse-Engineering)](Reverse-Engineering)** — protocol and platform research.
+* **[Getting Started](Getting-Started)** — install the software and make the first connection.
+* **[Architecture](Architecture)** — understand how the PC, Raspberry Pi, remote controller and drone communicate.
+* **[Installation](Installation)** — platform-specific installation instructions.
+* **[How to Fly](How-to-Fly)** — controls, flight workflow and safety notes.
+* **[Raspberry Pi](Raspberry-Pi)** — setup and troubleshooting for the Pi bridge.
+* **[Development](Development)** — build the project and run tests locally.
+* **[CI/CD and Releases](CI-CD-and-Releases)** — builds, release tags and packaged artifacts.
+* **[Troubleshooting](Troubleshooting)** — common problems and fixes.
+* **[Reverse Engineering](Reverse-Engineering)** — protocol and platform research.
 
 ## Project structure
 
