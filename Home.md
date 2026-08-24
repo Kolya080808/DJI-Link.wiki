@@ -63,8 +63,8 @@ This keeps the Wiki easier to navigate while preserving the complete technical r
 
 DJI Link is an independent project and is not affiliated with, endorsed by or supported by DJI.
 
-See the repository README for the current limitations, supported platforms and release downloads.
+See the [repository README](../) for the current limitations, supported platforms and release downloads.
 
 ---
 
-**Next:** [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
+**Next:** [Getting Started](Getting-Started)
