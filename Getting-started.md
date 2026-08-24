@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide explains how to get DJI Link running for the first time.
 
 DJI Link consists of a desktop application and, depending on the setup, a Raspberry Pi bridge used to communicate with the DJI remote controller and aircraft.
