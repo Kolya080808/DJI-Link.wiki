@@ -1,89 +1,133 @@
-DJI Link implements the WM160 protocol based on independent reverse engineering of DJI Fly, DJI's SDK materials, captured frames and hardware tests.
+This section explains what DJI Link has learned about the DJI Fly application, the WM160 aircraft and the communication layers used by the project.
 
-The detailed research remains in the repository:
+The goal is not to reproduce DJI Fly. The goal is to understand the parts of the stack needed to communicate with hardware, decode telemetry, control supported functions, and document the protocol accurately.
+
+> ⚠️ **Safety and scope**
+>
+> Reverse-engineering notes in this Wiki are intended for hardware that you own or are authorized to research. Flight-control experiments should be performed with the aircraft secured and with an understanding of the risks.
+
+## Research target
+
+The primary target is the **DJI Mavic Mini 1 / WM160**.
+
+During analysis, the project used several evidence sources:
+
+- public DJI Mobile SDK material;
+- decompiled DJI Fly application code;
+- native libraries such as `libsdk_jni.so`;
+- captured protocol traffic;
+- firmware and application strings;
+- live hardware tests;
+- correlation between high-level MSDK operations and low-level DUML frames.
+
+The important distinction is between **static evidence** and **hardware-verified behavior**. A protocol field found in an SDK or smali class is not automatically considered correct until the behavior is confirmed against the target hardware.
+
+## What is actually under the hood?
+
+At a simplified level:
+
+```text
+DJI Fly / MSDK concepts
+        │
+        ▼
+   KeyValue / DUML
+        │
+        ▼
+  transport / composite
+        │
+        ├── video payloads
+        └── control + telemetry
+                │
+                ▼
+         Remote Controller
+                │
+             DJI link
+                │
+                ▼
+             WM160 FC
+```
+
+DJI Link does not need to reproduce the entire DJI application. It implements the subset of protocol behavior required by the desktop client.
+
+## Research areas
+
+### Protocol
+
+The project reverse-engineered DUML frame structure, command sets, checksums, addressing, and selected encrypted/configuration paths.
+
+See:
+
+- [Protocol Overview](Protocol-Overview)
+- [DUML research in the repository](https://github.com/Kolya080808/DJI-Link/tree/main/dji_link_beta/reverse_docs)
+
+### Flight control
+
+Flight control required understanding several independent concepts:
+
+- command authority;
+- flight-state gates;
+- virtual-stick input;
+- takeoff/landing/RTH commands;
+- control modes;
+- flight-controller parameters.
+
+See:
+
+- [Flight Control](Flight-Control)
+- [Flight Parameters](Flight-Parameters)
+
+### Telemetry
+
+Telemetry is decoded from push data into a stable application-level state model.
+
+See:
+
+- [Telemetry](Telemetry)
+- `dji_link_beta/reverse_docs/TELEMETRY_TRUTH.md`
+
+### Camera and media
+
+Camera control and media access use separate command paths and state transitions.
+
+See:
+
+- [Camera and Media](Camera-and-Media)
+- `dji_link_beta/reverse_docs/MEDIA_*.md`
+
+## Evidence levels
+
+The repository uses several practical levels of confidence:
+
+| Level | Meaning |
+| --- | --- |
+| **Static** | Found in an SDK, APK, native library or data table. |
+| **Correlated** | Matches multiple independent sources. |
+| **Captured** | Observed in real traffic from the target application/device. |
+| **Hardware-verified** | Sent/received and confirmed on WM160 hardware. |
+| **Application-verified** | Used successfully by DJI Link itself. |
+
+When documents disagree, prefer the most recent hardware-verified result and keep the older result as historical context.
+
+## Why the notes are kept in the repository
+
+The reverse-engineering corpus is intentionally larger than the Wiki.
+
+The repository contains raw tables, command maps, reconstructed DEX material, research notes and historical experiments under:
 
 ```text
 dji_link_beta/reverse_docs/
 ```
 
-## Where to start
+The Wiki provides the readable explanation. The repository remains the source of record for raw technical material.
 
-The best entry points are:
+## Start here
 
-- `MASTER_REPORT.md` — consolidated overview;
-- `APP_MAP_INDEX.md` — map of DJI Fly subsystems;
-- `FLIGHT_GATING.md` — flight preconditions;
-- `DUML_COMMANDS_FULL.md` — verified command layouts;
-- `ERROR_CODES.md` — diagnostic text;
-- `TELEMETRY_TRUTH.md` — verified telemetry decoding.
+Recommended reading order:
 
-## What is authoritative?
-
-The reverse-engineering directory contains both historical experiments and later corrections.
-
-Where documents disagree, prefer the documents explicitly marked as later, hardware-verified or authoritative.
-
-Examples include newer research around:
-
-- virtual stick;
-- home point;
-- RTH altitude;
-- recording/photo sequencing;
-- WM160 media transport.
-
-Do not copy an old protocol hypothesis into new code without checking its status.
-
-## Main research areas
-
-### Protocol
-
-DUML framing, CRCs, encryption modes and transport are documented in:
-
-- `DUML_COMMANDS_FULL.md`
-- `DUML_ENCRYPTION.md`
-- `PARAM_WIRE.md`
-- `KEYVALUE_DUML_TRANSPORT.md`
-
-See [Protocol Overview](Protocol-Overview).
-
-### Flight control
-
-The reverse-engineering notes cover flight authority, virtual stick, takeoff gates, modes and limits.
-
-See [Flight Control](Flight-Control).
-
-### Telemetry
-
-The OSD stream and verified offsets are documented in:
-
-- `TELEMETRY_TRUTH.md`
-- `TELEMETRY_TABLE.txt`
-- `ERROR_CODES.md`
-
-See [Telemetry](Telemetry).
-
-### Camera and media
-
-The repository contains several generations of media research. The later WM160 findings supersede earlier transport guesses.
-
-See [Camera and Media](Camera-and-Media).
-
-### Parameters
-
-Flight-controller parameters use hashed parameter names.
-
-See [Flight Parameters](Flight-Parameters).
-
-## Research discipline
-
-The repository is a reverse-engineering project, so findings can change.
-
-When adding a new result, record:
-
-1. where the information came from;
-2. whether it was observed in app code, SDK code, captured frames or hardware;
-3. the exact aircraft/firmware context when known;
-4. whether the result is verified or still experimental;
-5. which older document it supersedes.
-
-This makes the documentation much easier to trust later.
+1. [Protocol Overview](Protocol-Overview)
+2. [Flight Control](Flight-Control)
+3. [Telemetry](Telemetry)
+4. [Camera and Media](Camera-and-Media)
+5. [Flight Parameters](Flight-Parameters)
+6. [Reverse Engineering Methodology](Reverse-Engineering-Methodology)
+7. [Research Status](Reverse-Engineering-Status)
