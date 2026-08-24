@@ -89,11 +89,11 @@ The exact dependencies and build options depend on the platform.
 >
 > Use the platform-specific instructions from the repository README if your system requires additional packages or configuration.
 
-## 4. Set up the [Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi) bridge
+## 4. Set up the [[Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi)](Raspberry-Pi) bridge
 
 When using the Raspberry Pi setup, configure the Pi according to:
 
-**[Raspberry Pi](Raspberry-Pi)**
+**[[Raspberry Pi](https://chatgpt.com/c/Raspberry-Pi)](Raspberry-Pi)**
 
 The Pi-side software is located under:
 
@@ -183,7 +183,7 @@ Check:
 * bridge process status;
 * the expected listening port.
 
-See [`[docs/NETWORK_FIX.md](https://github.com/your-user/your-repository/blob/main/docs/NETWORK_FIX.md)`](https://github.com/your-user/your-repository/blob/main/docs/NETWORK_FIX.md) in the repository for additional network troubleshooting.
+See [`[docs/NETWORK_FIX.md](https://chatgpt.com/blob/main/docs/NETWORK_FIX.md)`](../blob/main/docs/NETWORK_FIX.md) in the repository for additional network troubleshooting.
 
 ### No telemetry
 
@@ -193,8 +193,8 @@ Then check whether the required bridge and protocol components are running.
 
 See:
 
-* [`[TELEMETRY_TRUTH.md](https://github.com/your-user/your-repository/tree/main/dji_link_beta/reverse_docs)`](https://github.com/your-user/your-repository/tree/main/dji_link_beta/reverse_docs)
-* [`[TELEMETRY_TABLE.txt](https://github.com/your-user/your-repository/tree/main/dji_link_beta/reverse_docs)`](https://github.com/your-user/your-repository/tree/main/dji_link_beta/reverse_docs)
+* [`[TELEMETRY_TRUTH.md](https://chatgpt.com/tree/main/dji_link_beta/reverse_docs)`](../tree/main/dji_link_beta/reverse_docs)
+* [`[TELEMETRY_TABLE.txt](https://chatgpt.com/tree/main/dji_link_beta/reverse_docs)`](../tree/main/dji_link_beta/reverse_docs)
 
 ### The application builds but does not connect
 
