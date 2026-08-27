@@ -54,22 +54,23 @@ RECORD_PHOTO_RESEARCH_2026.md
 
 ## Media transport
 
-The repository contains several media research documents because the first protocol hypotheses were later corrected.
+The WM160 media protocol is still **largely unknown**. The project has identified the AOA/DUML transport,
+camera firmware routing, and three distinct DJI file-transfer families, but no successful retained capture
+yet proves which family DJI Fly selects for list, download, thumbnail, and delete on WM160.
 
 For current WM160 work, start with:
 
 ```text
-MEDIA_0XE0_RESEARCH_2026.md
-MEDIA_DELETE_VIEW_RESEARCH_2026.md
-MEDIA_LIST_DOWNLOAD_RESEARCH_2026.md
+FIRMWARE_MEDIA_HOME_LIMITS_2026.md
 ```
 
-Read the newer documents first when investigating media transport.
+The older `MEDIA_*.md` files remain useful research history and serializer references, but their claims
+about a selected `0x20/0x1F`, `0x22/0x24`, or litchis `0x26/0x27` path are not current ground truth.
 
 ## Native C++ status
 
 The main README currently notes that the native C++ client does not yet expose the complete media list/download/delete path.
 
-The Python implementation contains more experimental media code.
+The Python implementation contains experimental media probe code, not a verified implementation.
 
 This difference is intentional: the native client is only taking functionality across after the underlying protocol behavior is sufficiently verified.
