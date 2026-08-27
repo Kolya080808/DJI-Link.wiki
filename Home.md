@@ -13,6 +13,10 @@ The project contains:
 * a reverse-engineered DUML protocol implementation;
 * extensive reverse-engineering documentation for DJI Fly and the WM160 platform.
 
+Media list/download/delete remains largely unknown. The repository documents the known transport,
+firmware routing, and candidate protocols, but the working WM160 wire sequence still needs an official-app
+capture.
+
 > ⚠️ **Warning**
 >
 > This project can control a real aircraft. Use it only with hardware you own or are authorized to operate. Unofficial flight-control software can cause crashes, flyaways, damage or injury.
