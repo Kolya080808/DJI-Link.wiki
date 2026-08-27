@@ -21,7 +21,7 @@
 - [DUML Deep Dive](Protocol-Deep-Dive)
 - [Flight Control — Reverse Engineering](Flight-Control-Reverse-Engineering)
 - [Telemetry — Reverse Engineering](Telemetry-Reverse-Engineering)
-- [Camera and Media — Reverse Engineering](Camera-Media-Reverse-Engineering)
+- [Camera and Media — Reverse Engineering](Camera-and-Media-Reverse-Engineering)
 - [Flight Parameters — Reverse Engineering](Flight-Parameters-Reverse-Engineering)
 - [Research Status](Reverse-Engineering-Status)
 
