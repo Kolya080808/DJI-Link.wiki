@@ -19,7 +19,6 @@ The project has strong evidence and implementation coverage for:
 
 These areas have significant implementation and research material but may still have firmware- or state-dependent behavior:
 
-- media listing and transfer;
 - home-point details;
 - flight-mode configuration;
 - no-GPS / flight gating behavior;
@@ -35,6 +34,8 @@ The following should be treated as research rather than stable application featu
 - firmware-bank/upgrade internals;
 - commands without a stable hardware test;
 - reverse-engineered subsystems not used by DJI Link.
+- media listing, thumbnail/original transfer, and delete: transport and candidate families are known, but
+  the WM160 protocol remains largely unknown and lacks a successful official-app wire capture;
 
 ## How to interpret repository documents
 
