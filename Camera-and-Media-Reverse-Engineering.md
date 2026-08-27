@@ -37,7 +37,9 @@ This is why the implementation waits for the relevant state before issuing the n
 
 ## Media is a separate protocol path
 
-Media storage operations use dedicated camera/general commands and a FileChannel-style inner protocol.
+The media protocol is still **largely unknown**. Static analysis proves multiple dedicated camera/general
+command families, including a FileChannel-style inner protocol, but it does not prove which family DJI Fly
+selects for WM160.
 
 Conceptually:
 
@@ -72,10 +74,10 @@ The media implementation has to account for:
 - transfer completion;
 - playback state.
 
-The authoritative research notes are under:
+The current cross-source report is:
 
 ```text
-dji_link_beta/reverse_docs/MEDIA_*.md
+dji_link_beta/reverse_docs/FIRMWARE_MEDIA_HOME_LIMITS_2026.md
 ```
 
 ## Why multiple media documents exist
@@ -91,4 +93,6 @@ Some early hypotheses were later corrected by:
 
 The latest research notes explicitly mark superseded findings.
 
-For current implementation work, use the newest hardware-verified document and check the corresponding `media.py` implementation.
+For current implementation work, do not treat `media.py` as authoritative. A complete bidirectional
+official DJI Fly AOA capture is still required to establish playback entry, protocol selection, list
+records, transfer ACK/EOF behavior, thumbnail ranges, and delete framing.
